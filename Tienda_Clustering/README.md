@@ -102,9 +102,9 @@ Al finalizar el análisis obtendrás:
 ## 📁 Estructura del proyecto
 
 ```
-6_Machine_Learning/
+6_Machine_Learning/Tienda_Clustering
 ├── Clustering_jerarquico_aglomerativo_tienda.ipynb
-├── Mall_Customers.csv          # (descárgalo por tu cuenta)
+├── Mall_Customers.csv          # datos, puedes descargarlos
 └── README.md                   # ← este archivo
 ```
 
