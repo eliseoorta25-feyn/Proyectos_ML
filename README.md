@@ -14,7 +14,7 @@ Cada proyecto está organizado por carpeta y trata un problema distinto de Machi
 | Proyecto | Qué hace | Técnicas principales |
 |----------|----------|----------------------|
 | 🛍️ **Clustering Jerárquico Aglomerativo - Tienda** | Segmenta clientes de un centro comercial según sus ingresos y puntuación de gasto. | Clustering jerárquico, dendrogramas, `scikit-learn` |
-| 👤 **Reconocimiento Facial con PCA y SVC** | Reduce dimensionalidad de rostros y los clasifica con una máquina de vectores de soporte. | PCA, SVC, `OpenCV`, `scikit-learn` |
+| 👤 **Reconocimiento Facial con PCA y SVC** | Reduce dimensionalidad de rostros y los clasifica con una máquina de vectores de soporte. | PCA, SVC, `scikit-learn` |
 
 *Más proyectos próximamente... 🚀*
 
@@ -86,11 +86,11 @@ Cada proyecto está organizado por carpeta y trata un problema distinto de Machi
 ---
 ## 📬 Contacto
 
-¿Tienes una sugerencia, una pregunta o quieres colaborar?
+¿Tienes una sugerencia, una pregunta?
 
 - 📧 **Email:** tu-correo@ejemplo.com  
-- 💼 **LinkedIn:** [linkedin.com/in/tu-usuario](https://linkedin.com/in/eliseo-orta25)  
-- 🐙 **GitHub:** [github.com/TU_USUARIO](https://github.com/eliseoorta25-feyn)
+- 💼 **LinkedIn:** (https://linkedin.com/in/eliseo-orta25)  
+- 🐙 **GitHub:** (https://github.com/eliseoorta25-feyn)
 
 ---
 Gracias por visitar mi portafolio. ¡Espero que los proyectos te sean útiles! 😊
