@@ -91,9 +91,8 @@ Al finalizar el análisis tendrás:
 ## 📁 Estructura del proyecto
 
 ```
-6_Machine_Learning/
+6_Machine_Learning/Reconocimiento_facial
 ├── Rec_Facial_PCA_Eliseo_Orta_SVC.ipynb
-├── olivetti_faces/             # Carpeta con las imágenes (local)
 └── README.md                   # ← este archivo
 ```
 
@@ -102,9 +101,7 @@ Al finalizar el análisis tendrás:
 ## ✍️ Autor
 
 **Eliseo Orta**  
-Portafolio de proyectos de Machine Learning  
-📧 tu-correo@ejemplo.com  
-🐙 github.com/TU_USUARIO
+
 
 ---
 
