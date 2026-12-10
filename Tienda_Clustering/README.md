@@ -113,9 +113,7 @@ Al finalizar el análisis obtendrás:
 ## ✍️ Autor
 
 **Eliseo Orta**  
-Portafolio de proyectos de Machine Learning  
-📧 tu-correo@ejemplo.com  
-🐙 github.com/TU_USUARIO
+
 
 ---
 
