@@ -37,7 +37,7 @@ pip install pandas numpy matplotlib seaborn scipy scikit-learn jupyter
 ```
 .
 ├── Clustering_jerarquico_aglomerativo_tienda.ipynb
-├── Mall_Customers.csv          # Archivo de datos (no incluido)
+├── Mall_Customers.csv          # Archivo de datos 
 └── README.md
 ```
 
