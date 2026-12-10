@@ -88,7 +88,7 @@ Cada proyecto está organizado por carpeta y trata un problema distinto de Machi
 
 ¿Tienes una sugerencia, una pregunta?
 
-- 📧 **Email:** tu-correo@ejemplo.com  
+- 📧 **Email:** eliseoorta25@gmail.com  
 - 💼 **LinkedIn:** (https://linkedin.com/in/eliseo-orta25)  
 - 🐙 **GitHub:** (https://github.com/eliseoorta25-feyn)
 
