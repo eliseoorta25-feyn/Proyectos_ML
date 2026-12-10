@@ -21,7 +21,7 @@ El objetivo es construir un sistema que pueda identificar a una persona a partir
 Se utiliza el conjunto de datos **Olivetti Faces**, que contiene imágenes de rostros de 40 personas distintas (10 imágenes por persona).
 
 En tu carpeta local deberías tener la carpeta `olivetti_faces/` con las imágenes.  
-> ⚠️ **Nota:** Este conjunto de datos **no está incluido** en el repositorio por su tamaño. Debes descargarlo o tenerlo disponible localmente en la misma carpeta que el cuaderno.
+> ⚠️ **Nota:** Este conjunto de datos **no está incluido** en el repositorio por su tamaño. Debes descargarlo o tenerlo disponible localmente en la misma carpeta que el cuaderno. El link esta disponible en el archivo .ipynb
 
 ---
 
